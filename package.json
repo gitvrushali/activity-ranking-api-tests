@@ -1,0 +1,27 @@
+{
+  "name": "collinson-qa-assessment",
+  "version": "1.0.0",
+  "description": "QA Assessment - Playwright + Cucumber BDD Framework",
+  "main": "index.js",
+"scripts": {
+  "test": "cucumber-js",
+   "test:ui": "cucumber-js --tags \"@ui\"",
+  "test:api": "cucumber-js --tags \"@api\"",
+   "test:all": "cucumber-js",
+  "report": "node reporter.js"
+}
+
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^20.11.30",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "playwright": "^1.58.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

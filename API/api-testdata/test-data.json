@@ -1,0 +1,35 @@
+{
+  "activityRanking": {
+    "validCity": {
+      "city": "London",
+      "expectedStatus": 200,
+      "expectedDays": 7,
+      "rankRange": {
+        "min": 1,
+        "max": 10
+      }
+    },
+    "anotherValidCity": {
+      "city": "Tokyo",
+      "expectedStatus": 200,
+      "expectedDays": 7
+    },
+    "invalidCity": {
+      "city": "InvalidCity123",
+      "expectedStatus": 404,
+      "expectedMessage": "City not found"
+    },
+    "emptyCity": {
+      "city": "",
+      "expectedStatus": 400,
+      "expectedMessage": "City parameter is required"
+    },
+    "numericCity": {
+      "city": "12345",
+      "expectedStatus": 400,
+      "expectedMessage": "Invalid city name"
+    }
+  }
+}
+
+
